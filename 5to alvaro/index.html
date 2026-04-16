@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tienda Deportiva</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f4f4f4;
+    }
+
+    header {
+      background-color: #111;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    .container {
+      padding: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .producto {
+      background: white;
+      margin: 15px;
+      padding: 15px;
+      border-radius: 10px;
+      width: 250px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .producto img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .producto h3 {
+      margin: 10px 0;
+    }
+
+    .btn {
+      background-color: #28a745;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background-color: #218838;
+    }
+
+    footer {
+      text-align: center;
+      padding: 10px;
+      background: #111;
+      color: white;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Tienda Deportiva</h1>
+  <p>Ropa deportiva de calidad</p>
+</header>
+
+<div class="container">
+
+  <div class="producto">
+    <img src="https://via.placeholder.com/250" alt="Camiseta deportiva">
+    <h3>Camiseta deportiva</h3>
+    <p>Precio: 80 Bs</p>
+    <button class="btn" onclick="enviarPedido('Camiseta deportiva - 80 Bs')">Comprar</button>
+  </div>
+
+  <div class="producto">
+    <img src="https://via.placeholder.com/250" alt="Short deportivo">
+    <h3>Short deportivo</h3>
+    <p>Precio: 60 Bs</p>
+    <button class="btn" onclick="enviarPedido('Short deportivo - 60 Bs')">Comprar</button>
+  </div>
+
+  <div class="producto">
+    <img src="https://via.placeholder.com/250" alt="Zapatillas deportivas">
+    <h3>Zapatillas deportivas</h3>
+    <p>Precio: 250 Bs</p>
+    <button class="btn" onclick="enviarPedido('Zapatillas deportivas - 250 Bs')">Comprar</button>
+  </div>
+
+</div>
+
+<footer>
+  <p>Contacto: 63362249</p>
+</footer>
+
+<script>
+  function enviarPedido(producto) {
+    let numero = "59163362249";
+    let mensaje = "Hola, quiero comprar: " + producto;
+    let url = "https://wa.me/" + numero + "?text=" + encodeURIComponent(mensaje);
+
+    window.open(url, "_blank");
+  }
+</script>
+
+</body>
+</html>
